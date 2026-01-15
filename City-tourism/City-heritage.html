@@ -1,0 +1,153 @@
+
+
+
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title> Hyd Heritage </title>
+    <style>
+      .navbar{
+           background: black;
+           height:3vh;
+           width:100vw;
+           position: sticky;
+        }
+      nav a{
+           color: white;
+           padding: 120px;
+           text-decoration: none;
+        }
+      nav a:hover{
+           color:green;
+        }
+      body{
+        box-sizing: border-box;
+      }
+      .heading{
+          display:flex;
+          justify-content: space-around;
+          width: 50vw;
+          position: relative;
+          left: 25vw;
+        }
+        marquee{
+           background: brown;
+           color: white;
+        }
+        .heading img{
+           width:200px;
+           height:200px;
+           border-radius:50%;
+        }
+        .heading h1{
+           color: green;
+           position: relative;
+           top: 20px;
+           right: 13px;
+           font-size:50px;
+        }
+        .place{
+           width:250px;
+           height:250px;
+           border: solid black 1px;
+           box-shadow: 1px 1px 9px black; 
+           animation: leftmove;
+           animation-duration: 1s;
+           animation-iteration-count: 1;
+           animation-fill-mode: forwards;
+        }
+        @keyframes leftmove{
+           0%{
+              transform: translateX(-30px);
+              opacity:0;
+           }
+           100%{
+              transform: translateX(0px);
+              opacity:1;
+           }
+        }
+        @keyframes rightmove{
+           0%{
+              transform: translateX(30px);
+              opacity:0;
+           }
+           100%{
+              transform: translateX(0px);
+              opacity:1;
+           }
+        }
+        .place img{
+           width:100%;
+           height:75%;
+        }
+        .places{
+           display:grid;
+           grid-template-columns: repeat(3 , 1fr);
+           grid-template-rows: repeat(2 , 1fr);
+           row-gap:10px;
+         }
+          #palace , #birla{
+           position: relative;
+           left:50%;
+         }
+         .place:hover{
+           transition-property:all;
+           transition-duration:1s;
+           background:yellow;
+         }
+         a{
+            text-decoration: none;
+            color:orange;
+         }
+    </style>
+  </head>
+  <body>
+      <div class="heading">
+         <div> <img src="https://cdn.dribbble.com/users/1089738/screenshots/3236245/img_20170121_110314_962.jpg"></img></div>
+         <div> <h1> Hyderabad Tourism </div>
+      </div>
+      <div class="navbar" style="margin:none">
+         <nav>
+            <a href="index.html">Home </a>
+            <a href="City-heritage.html"> Heritage </a>
+            <a href="Hotels.html"> Hotel Booking </a>
+            <a href="Gallery.html"> Gallery </a>
+         </nav>
+      </div>
+      <div><marquee direction="right"> Welcome to Hyderabad!! Explore our website! </marquee></div> 
+      <div><h2 style="text-align:center; color: brown; font-size:30px"> Our top destinations </h2></div>
+     <div class="places">
+         <div class="place">
+            <a href="CharMinar.html">
+               <div> <img  src="https://4.bp.blogspot.com/-aXUVc7zEoZM/V2ngHXJGkmI/AAAAAAAAAvY/7J1CmGFUoD4dTGlb584fhY8jyKh9Yh6pACLcB/s1600/Charminar%255B1%255D.jpg"></img></div>
+               <div><h2 style="text-align:center"> Char Minar</h2> </div>
+            </a>
+         </div>
+         <div class="place">
+            <a href="GolcondaFort.html">
+               <div> <img src="https://th.bing.com/th/id/R.064f2b98c3026cb037c9f3b468292fd1?rik=1Y4WCsTJseakjQ&riu=http%3a%2f%2f3.bp.blogspot.com%2f-y62A9HnXRr4%2fU7f8wnsQFeI%2fAAAAAAAABq4%2fbxFT15Bc1Xk%2fs1600%2fGolconda-Fort.jpg&ehk=7Oasvei5%2bDyeDf8H3r9lDRcQ2ng8enuiBLSiYeOfEa0%3d&risl=&pid=ImgRaw&r=0"></img></div>
+               <div><h2 style="text-align:center"> Golconda Fort</h2> </div>
+            </a>
+         </div>
+          <div class="place">
+            <a href="LumbiniPark.html">
+               <div> <img src="https://housing.com/news/wp-content/uploads/2023/05/What-makes-Lumbini-Park-Hyderabad-a-modern-day-landmark-01.jpg"></img></div>
+               <div><h2 style="text-align:center"> Lumbini Park</h2> </div>
+            </a>
+         </div>
+         <div class="place" id="birla">
+            <a href="BirlaTemple.html">
+               <div> <img src="https://media-cdn.tripadvisor.com/media/photo-s/11/a1/d1/c7/photo0jpg.jpg" style="width:80%; height:75%;"></img></div>
+               <div><h2 style="text-align:center">Birla Temple</h2> </div>
+            </a>
+         </div>
+         <div class="place" id="palace">
+            <a href="ChowmallaPalace.html">
+               <div> <img src="https://www.holidify.com/images/cmsuploads/compressed/13761119445755c029184b_20220523165504.jpeg"></img></div>
+               <div><h2 style="text-align:center">Chowmahalla Palce</h2> </div>
+            </a>
+         </div>
+     </div>
+  </body>
+</html>
