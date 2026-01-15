@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+   <head>
+     <title>Hyderabad Tour</title>
+     <style>
+       .heading{
+          display:flex;
+          justify-content: space-around;
+          width: 50vw;
+          position: relative;
+          left: 25vw;
+          animation-name:fadin;
+          animation-iteration-count:1;
+          animation-fill-mode:forwards;
+          animation-duration:1.5s;
+        }
+        @keyframes fadin{
+           0%{
+             opacity:0;
+           }
+           100%{
+             opacity:1;
+           }
+        }
+        .heading img{
+           width:200px;
+           height:200px;
+           border-radius:50%;
+        }
+        .heading h1{
+           color: green;
+           position: relative;
+           top: 20px;
+           right: 25px;
+           font-size:50px;
+        }
+        marquee{
+           background: brown;
+           color: white;
+        }
+        .navbar{
+           background: black;
+           height:3vh;
+           position:fixed;
+        }
+        nav a{
+           color: white;
+           padding: 120px;
+           text-decoration: none;
+        }
+        nav a:hover{
+           color:green;
+        }
+        .desc{
+           width:60vw;
+           background: beige;
+           color: brown;
+           position: relative;
+           left: 150px;
+           height:30vw;
+           display:flex;
+           flex-direction: column;
+           justify-content: space-around;
+         }
+        .description{
+           display: flex; 
+        }
+        .desc:hover{
+           background:brown;
+           transform: scale(1.1);
+           transition-property:all;
+           transition-duration:1s;
+           color:orange;
+        }   
+        img{
+            width:20vw;
+            height:30vh;
+        }          
+     </style>
+   </head>
+   <body>
+      <div class="heading">
+          <div> <img src="https://cdn.dribbble.com/users/1089738/screenshots/3236245/img_20170121_110314_962.jpg"></img></div>
+          <div> <h1> Hyderabad Tourism </div>
+      </div>
+      <div class="navbar" style="width:100vw">
+          <nav>
+              <a href="index.html">Home </a>
+              <a href="City-heritage.html"> Heritage </a>
+              <a href="Hotels.html"> Hotel Booking </a>
+              <a href="Gallery.html"> Gallery </a>
+          </nav>
+      </div>
+      <br>
+      <div><marquee direction="right"> Welcome to Hyderabad!! Explore our website! </marquee></div> 
+      <div class="desc">
+         <div> <h1 style="color: orange; text-align:center ;position:relative; ">Birla Temple</h1> </div>
+         <div class="description"> 
+           <p> 
+             Birla Temple is the capital and largest city of the Indian state of Telangana. It occupies 650 km (250 sq mi) on the Deccan Plateau along the banks of the 
+             Musi River, in the northern part of Southern India. With an average altitude of 542 m (1,778 ft), much of Hyderabad is situated on hilly terrain around 
+             artificial lakes. We have taken the intiative to show this to entire world. Explore our website for tourism and hotel booking;
+             <div><img src="https://media-cdn.tripadvisor.com/media/photo-s/11/a1/d1/c7/photo0jpg.jpg" width:10vw height:10vh></div>
+           </p>
+         </div>
+      </div>
+   </body>
+</html>
